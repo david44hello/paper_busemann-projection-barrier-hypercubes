@@ -1,0 +1,2125 @@
+{
+  "description": "IEEE-754 float64 four-quadrant box cover of [0.25, 1] x [5e-5*x^2, 0.62*x] for Section 6.2",
+  "mode": "quad4_union",
+  "N_boxes": 113,
+  "min_box_val": 1.000124,
+  "target_margin": 1.0001,
+  "relax": 1e-10,
+  "boxes": [
+    {
+      "x": [
+        0.25,
+        0.3
+      ],
+      "y": [
+        0.07,
+        0.14
+      ],
+      "min_vert": 1.000288,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.31,
+        "ph": 0.12,
+        "wm_frac": 0.3,
+        "n_verts": 40
+      }
+    },
+    {
+      "x": [
+        0.25,
+        0.3
+      ],
+      "y": [
+        0.14,
+        0.186
+      ],
+      "min_vert": 1.008868,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.12,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 44
+      }
+    },
+    {
+      "x": [
+        0.3,
+        0.35
+      ],
+      "y": [
+        4.5e-06,
+        0.01
+      ],
+      "min_vert": 1.002216,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.31,
+        "ph": 0.12,
+        "wm_frac": 0.3,
+        "n_verts": 38
+      }
+    },
+    {
+      "x": [
+        0.3,
+        0.35
+      ],
+      "y": [
+        0.07,
+        0.14
+      ],
+      "min_vert": 1.001581,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.31,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 44
+      }
+    },
+    {
+      "x": [
+        0.3,
+        0.35
+      ],
+      "y": [
+        0.14,
+        0.217
+      ],
+      "min_vert": 1.000343,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.12,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.35,
+        0.4
+      ],
+      "y": [
+        6.12e-06,
+        0.01
+      ],
+      "min_vert": 1.002048,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.31,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 34
+      }
+    },
+    {
+      "x": [
+        0.35,
+        0.4
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.000124,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.31,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 32
+      }
+    },
+    {
+      "x": [
+        0.35,
+        0.4
+      ],
+      "y": [
+        0.07,
+        0.14
+      ],
+      "min_vert": 1.000324,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.31,
+        "ph": 0.27042,
+        "wm_frac": 0.3,
+        "n_verts": 48
+      }
+    },
+    {
+      "x": [
+        0.35,
+        0.4
+      ],
+      "y": [
+        0.14,
+        0.248
+      ],
+      "min_vert": 1.00169,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.22,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.4,
+        0.45
+      ],
+      "y": [
+        8e-06,
+        0.01
+      ],
+      "min_vert": 1.000291,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.31954,
+        "ph": 0.31954,
+        "wm_frac": 0.3,
+        "n_verts": 32
+      }
+    },
+    {
+      "x": [
+        0.4,
+        0.45
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.003175,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.4,
+        0.45
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.000739,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 40
+      }
+    },
+    {
+      "x": [
+        0.4,
+        0.45
+      ],
+      "y": [
+        0.07,
+        0.14
+      ],
+      "min_vert": 1.004144,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.31954,
+        "wm_frac": 0.3,
+        "n_verts": 48
+      }
+    },
+    {
+      "x": [
+        0.4,
+        0.45
+      ],
+      "y": [
+        0.14,
+        0.25
+      ],
+      "min_vert": 1.00177,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.31,
+        "ph": 0.31954,
+        "wm_frac": 0.3,
+        "n_verts": 48
+      }
+    },
+    {
+      "x": [
+        0.4,
+        0.45
+      ],
+      "y": [
+        0.25,
+        0.279
+      ],
+      "min_vert": 1.013677,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.12,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 44
+      }
+    },
+    {
+      "x": [
+        0.45,
+        0.5
+      ],
+      "y": [
+        1.0125e-05,
+        0.01
+      ],
+      "min_vert": 1.000684,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.37062,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.45,
+        0.5
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.001969,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.45,
+        0.5
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.000186,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 42
+      }
+    },
+    {
+      "x": [
+        0.45,
+        0.5
+      ],
+      "y": [
+        0.07,
+        0.14
+      ],
+      "min_vert": 1.000357,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 48
+      }
+    },
+    {
+      "x": [
+        0.45,
+        0.5
+      ],
+      "y": [
+        0.14,
+        0.25
+      ],
+      "min_vert": 1.002287,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.31,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 50
+      }
+    },
+    {
+      "x": [
+        0.45,
+        0.5
+      ],
+      "y": [
+        0.25,
+        0.31
+      ],
+      "min_vert": 1.004282,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.12,
+        "ph": 0.72,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.5,
+        0.55
+      ],
+      "y": [
+        1.25e-05,
+        0.01
+      ],
+      "min_vert": 1.000565,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.31,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.5,
+        0.55
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.002043,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.5,
+        0.55
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.002927,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 40
+      }
+    },
+    {
+      "x": [
+        0.5,
+        0.55
+      ],
+      "y": [
+        0.07,
+        0.14
+      ],
+      "min_vert": 1.002753,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 44
+      }
+    },
+    {
+      "x": [
+        0.5,
+        0.55
+      ],
+      "y": [
+        0.14,
+        0.25
+      ],
+      "min_vert": 1.002347,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.42353,
+        "wm_frac": 0.3,
+        "n_verts": 52
+      }
+    },
+    {
+      "x": [
+        0.5,
+        0.55
+      ],
+      "y": [
+        0.25,
+        0.341
+      ],
+      "min_vert": 1.00504,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.12,
+        "ph": 0.72,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.55,
+        0.6
+      ],
+      "y": [
+        1.5125e-05,
+        0.01
+      ],
+      "min_vert": 1.000842,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.55,
+        0.6
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.001317,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 38
+      }
+    },
+    {
+      "x": [
+        0.55,
+        0.6
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.000291,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.47814,
+        "wm_frac": 0.3,
+        "n_verts": 38
+      }
+    },
+    {
+      "x": [
+        0.55,
+        0.6
+      ],
+      "y": [
+        0.07,
+        0.14
+      ],
+      "min_vert": 1.00058,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.47814,
+        "wm_frac": 0.3,
+        "n_verts": 42
+      }
+    },
+    {
+      "x": [
+        0.55,
+        0.6
+      ],
+      "y": [
+        0.14,
+        0.25
+      ],
+      "min_vert": 1.002094,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.72,
+        "wm_frac": 0.3,
+        "n_verts": 50
+      }
+    },
+    {
+      "x": [
+        0.55,
+        0.6
+      ],
+      "y": [
+        0.25,
+        0.372
+      ],
+      "min_vert": 1.002139,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.12,
+        "ph": 1.0,
+        "wm_frac": 0.3,
+        "n_verts": 50
+      }
+    },
+    {
+      "x": [
+        0.6,
+        0.65
+      ],
+      "y": [
+        1.8e-05,
+        0.01
+      ],
+      "min_vert": 1.002146,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 38
+      }
+    },
+    {
+      "x": [
+        0.6,
+        0.65
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.00045,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.72,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 40
+      }
+    },
+    {
+      "x": [
+        0.6,
+        0.65
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.000885,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.72,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 38
+      }
+    },
+    {
+      "x": [
+        0.6,
+        0.65
+      ],
+      "y": [
+        0.07,
+        0.14
+      ],
+      "min_vert": 1.003084,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.72,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 44
+      }
+    },
+    {
+      "x": [
+        0.6,
+        0.65
+      ],
+      "y": [
+        0.14,
+        0.25
+      ],
+      "min_vert": 1.000277,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.53437,
+        "ph": 0.53437,
+        "wm_frac": 0.3,
+        "n_verts": 48
+      }
+    },
+    {
+      "x": [
+        0.6,
+        0.65
+      ],
+      "y": [
+        0.25,
+        0.4
+      ],
+      "min_vert": 1.00771,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.22,
+        "ph": 1.0,
+        "wm_frac": 0.3,
+        "n_verts": 50
+      }
+    },
+    {
+      "x": [
+        0.6,
+        0.65
+      ],
+      "y": [
+        0.4,
+        0.403
+      ],
+      "min_vert": 1.07241,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 42
+      }
+    },
+    {
+      "x": [
+        0.65,
+        0.7
+      ],
+      "y": [
+        2.1125e-05,
+        0.01
+      ],
+      "min_vert": 1.002478,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.65,
+        0.7
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.000225,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.65,
+        0.7
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.002585,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 1.0,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 40
+      }
+    },
+    {
+      "x": [
+        0.65,
+        0.7
+      ],
+      "y": [
+        0.07,
+        0.14
+      ],
+      "min_vert": 1.001674,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 1.0,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.65,
+        0.7
+      ],
+      "y": [
+        0.14,
+        0.25
+      ],
+      "min_vert": 1.000427,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.72,
+        "wm_frac": 0.3,
+        "n_verts": 50
+      }
+    },
+    {
+      "x": [
+        0.65,
+        0.7
+      ],
+      "y": [
+        0.25,
+        0.4
+      ],
+      "min_vert": 1.000424,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.22,
+        "ph": 1.0,
+        "wm_frac": 0.3,
+        "n_verts": 54
+      }
+    },
+    {
+      "x": [
+        0.65,
+        0.7
+      ],
+      "y": [
+        0.4,
+        0.434
+      ],
+      "min_vert": 1.070633,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.7,
+        0.75
+      ],
+      "y": [
+        2.45e-05,
+        0.01
+      ],
+      "min_vert": 1.001114,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 34
+      }
+    },
+    {
+      "x": [
+        0.7,
+        0.75
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.00014,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.7,
+        0.75
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.000778,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 1.0,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 42
+      }
+    },
+    {
+      "x": [
+        0.7,
+        0.75
+      ],
+      "y": [
+        0.07,
+        0.14
+      ],
+      "min_vert": 1.00024,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 1.0,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.7,
+        0.75
+      ],
+      "y": [
+        0.14,
+        0.25
+      ],
+      "min_vert": 1.00153,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.6513,
+        "ph": 0.6513,
+        "wm_frac": 0.3,
+        "n_verts": 50
+      }
+    },
+    {
+      "x": [
+        0.7,
+        0.75
+      ],
+      "y": [
+        0.25,
+        0.4
+      ],
+      "min_vert": 1.004158,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.31,
+        "ph": 1.0,
+        "wm_frac": 0.3,
+        "n_verts": 54
+      }
+    },
+    {
+      "x": [
+        0.7,
+        0.75
+      ],
+      "y": [
+        0.4,
+        0.465
+      ],
+      "min_vert": 1.070126,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 48
+      }
+    },
+    {
+      "x": [
+        0.75,
+        0.8
+      ],
+      "y": [
+        2.8125e-05,
+        0.01
+      ],
+      "min_vert": 1.001363,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.75,
+        0.8
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.001913,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.75,
+        0.8
+      ],
+      "y": [
+        0.14,
+        0.25
+      ],
+      "min_vert": 1.001186,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.71187,
+        "ph": 0.71187,
+        "wm_frac": 0.3,
+        "n_verts": 50
+      }
+    },
+    {
+      "x": [
+        0.75,
+        0.8
+      ],
+      "y": [
+        0.25,
+        0.4
+      ],
+      "min_vert": 1.003133,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 50
+      }
+    },
+    {
+      "x": [
+        0.75,
+        0.8
+      ],
+      "y": [
+        0.4,
+        0.496
+      ],
+      "min_vert": 1.06977,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 50
+      }
+    },
+    {
+      "x": [
+        0.8,
+        0.85
+      ],
+      "y": [
+        3.2e-05,
+        0.01
+      ],
+      "min_vert": 1.002872,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 34
+      }
+    },
+    {
+      "x": [
+        0.8,
+        0.85
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.000679,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.8,
+        0.85
+      ],
+      "y": [
+        0.14,
+        0.25
+      ],
+      "min_vert": 1.002121,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.77376,
+        "ph": 1.0,
+        "wm_frac": 0.3,
+        "n_verts": 50
+      }
+    },
+    {
+      "x": [
+        0.8,
+        0.85
+      ],
+      "y": [
+        0.25,
+        0.4
+      ],
+      "min_vert": 1.012156,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 50
+      }
+    },
+    {
+      "x": [
+        0.8,
+        0.85
+      ],
+      "y": [
+        0.4,
+        0.527
+      ],
+      "min_vert": 1.070984,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 50
+      }
+    },
+    {
+      "x": [
+        0.85,
+        0.9
+      ],
+      "y": [
+        3.6125e-05,
+        0.01
+      ],
+      "min_vert": 1.002794,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.85,
+        0.9
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.000873,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.85,
+        0.9
+      ],
+      "y": [
+        0.14,
+        0.25
+      ],
+      "min_vert": 1.001457,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 1.0,
+        "ph": 0.72,
+        "wm_frac": 0.3,
+        "n_verts": 50
+      }
+    },
+    {
+      "x": [
+        0.85,
+        0.9
+      ],
+      "y": [
+        0.25,
+        0.4
+      ],
+      "min_vert": 1.019616,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 52
+      }
+    },
+    {
+      "x": [
+        0.85,
+        0.9
+      ],
+      "y": [
+        0.4,
+        0.558
+      ],
+      "min_vert": 1.072756,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 48
+      }
+    },
+    {
+      "x": [
+        0.9,
+        0.95
+      ],
+      "y": [
+        4.05e-05,
+        0.01
+      ],
+      "min_vert": 1.001774,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.72,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.9,
+        0.95
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.000243,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.72,
+        "wm_frac": 0.3,
+        "n_verts": 38
+      }
+    },
+    {
+      "x": [
+        0.9,
+        0.95
+      ],
+      "y": [
+        0.25,
+        0.4
+      ],
+      "min_vert": 1.02734,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 52
+      }
+    },
+    {
+      "x": [
+        0.9,
+        0.95
+      ],
+      "y": [
+        0.4,
+        0.589
+      ],
+      "min_vert": 1.074404,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 48
+      }
+    },
+    {
+      "x": [
+        0.95,
+        1.0
+      ],
+      "y": [
+        4.5125e-05,
+        0.01
+      ],
+      "min_vert": 1.003904,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.72,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.95,
+        1.0
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.001759,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.72,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 40
+      }
+    },
+    {
+      "x": [
+        0.95,
+        1.0
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.001046,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.72,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.95,
+        1.0
+      ],
+      "y": [
+        0.25,
+        0.4
+      ],
+      "min_vert": 1.032898,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 52
+      }
+    },
+    {
+      "x": [
+        0.95,
+        1.0
+      ],
+      "y": [
+        0.4,
+        0.62
+      ],
+      "min_vert": 1.075682,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 52
+      }
+    },
+    {
+      "x": [
+        0.25,
+        0.275
+      ],
+      "y": [
+        3.125e-06,
+        0.01
+      ],
+      "min_vert": 1.000516,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.16808,
+        "ph": 0.16808,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.275,
+        0.3
+      ],
+      "y": [
+        3.13e-06,
+        0.01
+      ],
+      "min_vert": 1.000987,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.18975,
+        "ph": 0.18975,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.25,
+        0.275
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.001702,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.22,
+        "ph": 0.12,
+        "wm_frac": 0.3,
+        "n_verts": 40
+      }
+    },
+    {
+      "x": [
+        0.275,
+        0.3
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.000472,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.22,
+        "ph": 0.18975,
+        "wm_frac": 0.3,
+        "n_verts": 42
+      }
+    },
+    {
+      "x": [
+        0.275,
+        0.3
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.001438,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.22,
+        "ph": 0.18975,
+        "wm_frac": 0.3,
+        "n_verts": 42
+      }
+    },
+    {
+      "x": [
+        0.3,
+        0.325
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.000234,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.21206,
+        "ph": 0.21206,
+        "wm_frac": 0.3,
+        "n_verts": 40
+      }
+    },
+    {
+      "x": [
+        0.325,
+        0.35
+      ],
+      "y": [
+        0.01,
+        0.03
+      ],
+      "min_vert": 1.000318,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.23498,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 36
+      }
+    },
+    {
+      "x": [
+        0.3,
+        0.325
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.001594,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.31,
+        "ph": 0.12,
+        "wm_frac": 0.3,
+        "n_verts": 44
+      }
+    },
+    {
+      "x": [
+        0.325,
+        0.35
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.002095,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.31,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.35,
+        0.375
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.002621,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.31,
+        "ph": 0.22,
+        "wm_frac": 0.3,
+        "n_verts": 44
+      }
+    },
+    {
+      "x": [
+        0.375,
+        0.4
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.001463,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.28251,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 44
+      }
+    },
+    {
+      "x": [
+        0.75,
+        0.775
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.000441,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 1.0,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.775,
+        0.8
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.001016,
+      "cert": {
+        "kind": "V_sec2",
+        "mode": "quad4_union",
+        "th": 1.0,
+        "ph": 0.72,
+        "wm_frac": 0.3,
+        "n_verts": 44
+      }
+    },
+    {
+      "x": [
+        0.75,
+        0.8
+      ],
+      "y": [
+        0.07,
+        0.105
+      ],
+      "min_vert": 1.000492,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.75,
+        0.8
+      ],
+      "y": [
+        0.105,
+        0.14
+      ],
+      "min_vert": 1.000611,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.8,
+        0.825
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.001139,
+      "cert": {
+        "kind": "V_sec2",
+        "mode": "quad4_union",
+        "th": 1.0,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.825,
+        0.85
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.000217,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.8,
+        0.85
+      ],
+      "y": [
+        0.07,
+        0.105
+      ],
+      "min_vert": 1.000588,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.8,
+        0.85
+      ],
+      "y": [
+        0.105,
+        0.14
+      ],
+      "min_vert": 1.002064,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 0.72,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.85,
+        0.875
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.000334,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.875,
+        0.9
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.001478,
+      "cert": {
+        "kind": "V_sec2",
+        "mode": "quad4_union",
+        "th": 0.85289,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 44
+      }
+    },
+    {
+      "x": [
+        0.85,
+        0.9
+      ],
+      "y": [
+        0.07,
+        0.105
+      ],
+      "min_vert": 1.002397,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 42
+      }
+    },
+    {
+      "x": [
+        0.85,
+        0.9
+      ],
+      "y": [
+        0.105,
+        0.14
+      ],
+      "min_vert": 1.001975,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.42,
+        "ph": 1.0,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.9,
+        0.925
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.000818,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.72,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 42
+      }
+    },
+    {
+      "x": [
+        0.925,
+        0.95
+      ],
+      "y": [
+        0.03,
+        0.07
+      ],
+      "min_vert": 1.001527,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.72,
+        "ph": 0.35,
+        "wm_frac": 0.3,
+        "n_verts": 40
+      }
+    },
+    {
+      "x": [
+        0.9,
+        0.95
+      ],
+      "y": [
+        0.07,
+        0.105
+      ],
+      "min_vert": 1.003715,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.72,
+        "wm_frac": 0.3,
+        "n_verts": 42
+      }
+    },
+    {
+      "x": [
+        0.9,
+        0.95
+      ],
+      "y": [
+        0.105,
+        0.14
+      ],
+      "min_vert": 1.000611,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.5,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.9,
+        0.95
+      ],
+      "y": [
+        0.14,
+        0.195
+      ],
+      "min_vert": 1.008427,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.72,
+        "wm_frac": 0.3,
+        "n_verts": 44
+      }
+    },
+    {
+      "x": [
+        0.9,
+        0.95
+      ],
+      "y": [
+        0.195,
+        0.25
+      ],
+      "min_vert": 1.020968,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 48
+      }
+    },
+    {
+      "x": [
+        0.95,
+        1.0
+      ],
+      "y": [
+        0.07,
+        0.105
+      ],
+      "min_vert": 1.001876,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.96681,
+        "wm_frac": 0.3,
+        "n_verts": 44
+      }
+    },
+    {
+      "x": [
+        0.95,
+        1.0
+      ],
+      "y": [
+        0.105,
+        0.14
+      ],
+      "min_vert": 1.002909,
+      "cert": {
+        "kind": "V_sec",
+        "mode": "quad4_union",
+        "th": 0.55,
+        "ph": 0.72,
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.95,
+        1.0
+      ],
+      "y": [
+        0.14,
+        0.195
+      ],
+      "min_vert": 1.004338,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.95,
+        1.0
+      ],
+      "y": [
+        0.195,
+        0.25
+      ],
+      "min_vert": 1.02431,
+      "cert": {
+        "kind": "V_super",
+        "mode": "quad4_union",
+        "wm_frac": 0.3,
+        "n_verts": 46
+      }
+    },
+    {
+      "x": [
+        0.25,
+        0.275
+      ],
+      "y": [
+        0.03,
+        0.05
+      ],
+      "min_vert": 1.000499,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.16808,
+        "ph": 0.16808,
+        "wm_frac": 0.3,
+        "n_verts": 42
+      }
+    },
+    {
+      "x": [
+        0.25,
+        0.275
+      ],
+      "y": [
+        0.05,
+        0.07
+      ],
+      "min_vert": 1.002128,
+      "cert": {
+        "kind": "F1",
+        "mode": "quad4_union",
+        "th": 0.16808,
+        "ph": 0.16808,
+        "wm_frac": 0.3,
+        "n_verts": 40
+      }
+    }
+  ]
+}
