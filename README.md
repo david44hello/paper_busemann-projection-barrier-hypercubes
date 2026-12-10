@@ -3,6 +3,7 @@
 **Author:** Dave Goel  
 **First version:** December 9, 2026  
 **This version:** December 10, 2026 (`v1.26`)  
+**Preprints:** [Hexagon](https://hexagonmath.org/2612.01097) | [Zenodo](https://doi.org/10.5281/zenodo.25061722) (v1.26: `10.5281/zenodo.25061723`)  
 **Companion paper:** *Busemann's (1949) Convex Extension Conjecture Holds for Three-Dimensional Area in $L_p$, $1.4275 \le p \le 3.6$* — [Hexagon](https://hexagonmath.org/2612.00934) | [Zenodo](https://doi.org/10.5281/zenodo.25012861)
 
 ## Abstract
