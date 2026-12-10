@@ -1,0 +1,27 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "Barrier.projection_normal_form",
+    "Barrier.cube_volume",
+    "Barrier.projected_cube_floor",
+    "Barrier.optimal_cube_projection",
+    "Barrier.diagonal_three_volume",
+    "Barrier.exact_two_thirds",
+    "Barrier.diagonal_spline",
+    "Barrier.diagonal_fourier",
+    "Barrier.sinc_ceiling_decay",
+    "Barrier.extra_coordinates",
+    "Barrier.diagonal_projection_ceiling",
+    "Barrier.sinc_four",
+    "Barrier.ceiling_spline",
+    "Barrier.walsh_polarization",
+    "Barrier.walsh_simplex"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

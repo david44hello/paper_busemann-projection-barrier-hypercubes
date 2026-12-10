@@ -1,0 +1,297 @@
+version: v0.4
+project:
+  name: >-
+    Exact 2/3 and Decaying Hypercube Linear-Projection Barrier for Busemann's Conjecture and
+    Walsh-Simplex Polarization
+  description: >-
+    A 100% unconditional Lean 4.35.0 formalization of the exact 2/3 and decaying all-dimension
+    hypercube linear-projection barrier (Theorem 2.3 / Theorem A), Walsh determinant polarization
+    and simplex identity (Theorem 3.1(1) / Theorem B), and twenty-five supporting convex-geometric,
+    Fourier-analytic, harmonic, and optimization theorems from "Linear Projections Cannot Settle
+    Busemann's (1949) Conjecture: Exact 2/3 Barrier on Hypercubes" (Dave Goel, v1.26, 48 pp.). The
+    standalone Mathlib-only Palomar challenge (lean/RegistryChallenge.lean, 143 lines, 15 deliberate
+    statement-side sorry placeholders) compares fifteen 100% unconditional headline theorems with
+    exact definition matching strictly on Lean's three standard axioms (propext, Classical.choice,
+    Quot.sound): projection_normal_form, cube_volume, projected_cube_floor, optimal_cube_projection,
+    extra_coordinates, diagonal_three_volume (16/3), exact_two_thirds (2/3 at k = 3),
+    diagonal_spline, diagonal_fourier, sinc_ceiling_decay (I_m -> 0), diagonal_projection_ceiling
+    (attained optimal linear-projection ratio sincCeiling (k + 1) = (integral sinc(x)^(k+1) dx)/pi
+    for every k >= 1 and ambient dimension d >= k + 1), sinc_four (2/3), ceiling_spline,
+    walsh_polarization, and walsh_simplex. Supporting modules under lean/Barrier/ (19 submodules +
+    root lean/Barrier.lean + lean/RegistrySolution.lean = 21 zero-sorry proof modules across 23
+    .lean files, 40 public theorems total) also prove unconditionally the exact projected cube
+    volume formula and orthogonal minimizer (FacetFormula), alternating binomial formula and exact
+    values for m = 5..9 (Binomial), sharp leading asymptotic sqrt(m)*I_m -> sqrt(6/pi) (Laplace),
+    John-Urysohn vs. Kadets-Snobar floor comparison (John), Haar-sphere cube mean gauge (MeanGauge,
+    SphericalGauge), dual-pair ratios 32/(3*pi^2) and 81/64 (Duality), p-sum row-norm ball volumes
+    (MatrixBalls), opposite-sign five-box closure (FiveBox), Plucker-Hodge cancellation and radial
+    elimination (Hodge), spherical Beta moments for beta < 1 (Harmonics), closed-form hub
+    water-filling (WaterFilling), and nonpositive-product four-octahedra radius floor (Octahedra).
+    Lemma 1.1, universal convex-body John-projection construction and Urysohn inequality (Theorem
+    2.1), product-octahedron and exterior-calibration extensions (Theorem 2.3(2)-(3)), convex-body
+    lifting (Theorem 3.1), general Lozanovskii and Schatten singular-value bounds (Theorems
+    3.2-3.3), remaining five-box and needle/plate closures (Theorems 4.3-4.6, 5.1-5.3), full
+    cubic-harmonic stability windows (Theorems 5.5, 5.6, 5.8, 5.10), and positive-product
+    four-octahedra regimes (Theorems 6.2-6.16) are NOT formalized in Lean.
+  authors:
+  - Dave Goel
+  license: Apache-2.0
+  responsible_maintainers:
+  - Dave Goel
+classification:
+  arxiv:
+  - math.MG
+  - math.FA
+  - math.DG
+  msc2020:
+  - 52A21
+  - 52A38
+  - 49Q20
+  - 46B20
+  - 52A40
+  - 53C60
+sources:
+- title: "Linear Projections Cannot Settle Busemann's (1949) Conjecture: Exact 2/3 Barrier on Hypercubes"
+  authors:
+  - Dave Goel
+  id: 10.5281/zenodo.25061722
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25061722
+  relationship: formalizes
+- title: "A Theorem on Convex Bodies of the Brunn-Minkowski Type"
+  authors:
+  - Herbert Busemann
+  id: 10.1073/pnas.35.1.27
+  type: paper
+  location: https://doi.org/10.1073/pnas.35.1.27
+  relationship: background
+- title: "Volume Ratios and a Reverse Isoperimetric Inequality"
+  authors:
+  - Keith Ball
+  id: 10.1112/jlms/s2-44.2.351
+  type: paper
+  location: https://doi.org/10.1112/jlms/s2-44.2.351
+  relationship: background
+- title: "On a reverse form of the Brascamp-Lieb inequality"
+  authors:
+  - Franck Barthe
+  id: 10.1007/s002220050267
+  type: paper
+  location: https://doi.org/10.1007/s002220050267
+  relationship: background
+- title: "On Asymptotic Volume of Finsler Tori, Minimal Surfaces in Normed Spaces, and Symplectic Filling Volume"
+  authors:
+  - Dmitri Burago
+  - Sergei Ivanov
+  id: 10.2307/3597285
+  type: paper
+  location: https://doi.org/10.2307/3597285
+  relationship: background
+- title: "Minimality of planes in normed spaces"
+  authors:
+  - Dmitri Burago
+  - Sergei Ivanov
+  id: 10.1007/s00039-012-0170-y
+  type: paper
+  location: https://doi.org/10.1007/s00039-012-0170-y
+  relationship: background
+- title: "What is wrong with the Hausdorff measure in Finsler spaces"
+  authors:
+  - Juan Carlos Alvarez Paiva
+  - Gautier Berck
+  id: 10.1016/j.aim.2005.06.007
+  type: paper
+  location: https://doi.org/10.1016/j.aim.2005.06.007
+  relationship: background
+- title: "Centroid bodies and the convexity of area functionals"
+  authors:
+  - Andreas Bernig
+  id: 10.4310/jdg/1406552275
+  type: paper
+  location: https://doi.org/10.4310/jdg/1406552275
+  relationship: background
+status:
+  completeness: partial
+  scope: >-
+    Compares fifteen 100% unconditional headline theorems in lean/RegistryChallenge.lean (143 lines,
+    15 deliberate statement-side sorry placeholders) and lean/RegistrySolution.lean covering
+    Theorem 2.3(1) / Theorem A (exact 2/3 barrier at k = 3, all-dimension Fourier/B-spline
+    projection ceiling sincCeiling (k + 1) for every k >= 1 and d >= k + 1, decay to 0, projection
+    normal form, and extra-coordinate invariance: 13 targets) and Theorem 3.1(1) / Theorem B (Walsh
+    determinant polarization and simplex identity: 2 targets), supported by 19 unconditional
+    submodules under lean/Barrier/ plus root lean/Barrier.lean and lean/RegistrySolution.lean (21
+    zero-sorry proof modules across 23 .lean files, 40 public theorems total; zero external
+    hypotheses, zero errors, zero sorry in proof modules, zero custom Lean axioms, zero
+    native_decide). Supporting modules also prove 25 additional unconditional theorems covering
+    exact projected cube volume and orthogonal minimizer, alternating binomial values for m = 5..9,
+    sharp asymptotic sqrt(m)*I_m -> sqrt(6/pi), John-Urysohn floor comparisons, Haar-sphere cube
+    mean gauge, dual-pair ratios, p-sum row-norm ball volumes, opposite-sign five-box closure,
+    Plucker-Hodge cancellation, spherical Beta moments, hub water-filling, and nonpositive-product
+    four-octahedra radius floor. Does NOT formalize Lemma 1.1, universal convex-body John
+    projections (Theorem 2.1), Theorem 2.3(2)-(3), convex-body lifting (Theorem 3.1), general
+    Lozanovskii / Schatten singular-value bounds (Theorems 3.2-3.3), Theorems 4.3-4.6, 5.1-5.3,
+    full cubic-harmonic stability windows (Theorems 5.5, 5.6, 5.8, 5.10), or positive-product
+    four-octahedra regimes (Theorems 6.2-6.16).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    tool_setup: >-
+      Under the author's direction, an OpenAI Codex prover session authored the Lean 4.35.0 proof
+      library (lean/Barrier/) and standalone challenge and solution statements; a Google Gemini
+      coordinating session integrated the pure Apache-2.0 release wrapper, claim maps, audit
+      scripts, and metadata; and an independent verifier session (separate run, zero code authored)
+      audits statements against the frozen v1.26 manuscript and independently verifies the cold
+      build, kernel axiom reports, kernel replay, and comparator checks.
+fidelity:
+  divergences: >-
+    (1) Partial paper scope: Lemma 1.1, universal convex-body John-projection construction and
+    Urysohn inequality (Theorem 2.1), product-octahedron and exterior-calibration extensions
+    (Theorem 2.3(2)-(3)), convex-body lifting/optimization (Theorem 3.1), general Lozanovskii and
+    Schatten/Ky Fan singular-value bounds (Theorems 3.2-3.3), remaining five-box and needle/plate
+    closures (Theorems 4.3-4.6, 5.1-5.3), full cubic-harmonic stability windows (Theorems 5.5, 5.6,
+    5.8, 5.10), and positive-product four-octahedra regimes (Theorems 6.2-6.16) are NOT formalized
+    in Lean.
+    (2) Coordinate chart normalization: the diagonal k-plane in R^(k+1) is parametrized by dropping
+    one coordinate (graph z) and measured with standard k-dimensional Lebesgue volume; intrinsic
+    Euclidean volume differs by the identical factor sqrt(k + 1) in both section and projected cube
+    volumes, so every optimal projection ratio (2/3 at k = 3, sincCeiling (k + 1) in general)
+    matches the paper verbatim.
+    (3) Comparator curation: the 15 primary headline theorems (Theorems 2.3(1) and 3.1(1)) are
+    checked via lake comparator in lean/comparator.json, while all 25 additional supporting
+    theorems in lean/Barrier/ are compiled, axiom-audited in AUDIT.md and PrintAxioms.lean, and
+    replayed across all independent kernels via kernel_replay.sh.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Google Gemini
+  notes: >-
+    Pending independent statement audit and cold verification receipts (cold build, PrintAxioms,
+    kernel replay, and sandboxed lake comparator).
+alignment:
+  namespace: Barrier
+  statements:
+  - source: >-
+      Theorem 2.3(1) (projection normal form): every linear retraction onto the diagonal graph has
+      the form x -> x' + (sum x) v.
+    lean: Barrier.projection_normal_form
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.Projection.
+  - source: >-
+      Theorem 2.3(1) (cube Lebesgue volume): the unit hypercube [-1, 1]^k has volume 2^k.
+    lean: Barrier.cube_volume
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.Projection.
+  - source: >-
+      Theorem 2.3(1) (projected cube facet-minor floor): volume(P(B_infty^(k+1))) >=
+      (|1 + sum v| + sum |v_i|) * 2^k.
+    lean: Barrier.projected_cube_floor
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.Projection.
+  - source: >-
+      Theorem 2.3(1) (optimal cube projection): minimum projected chart volume among all linear
+      retractions is 2^k, attained by coordinate deletion.
+    lean: Barrier.optimal_cube_projection
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.Projection.
+  - source: >-
+      Theorem 2.3(1) (3D diagonal slice volume): the diagonal 3-plane section of the 4-cube has
+      chart volume 16/3.
+    lean: Barrier.diagonal_three_volume
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.OctahedralSlice.
+  - source: >-
+      Theorem 2.3(1) (exact 2/3 barrier at k = 3): the greatest linear-projection volume ratio for
+      the diagonal 3-plane in B_infty^4 is exactly 2/3.
+    lean: Barrier.exact_two_thirds
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.OctahedralSlice.
+  - source: >-
+      Theorem 2.3(1) (B-spline finite-difference identity): diagonal slice chart volume equals the
+      (n+1)-th central difference of (max(t,0))^n / n! at 0.
+    lean: Barrier.diagonal_spline
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.Spline.
+  - source: >-
+      Theorem 2.3(1) (Fourier sinc identity): diagonal slice volume divided by 2^k equals
+      (integral sinc(x)^(k+1) dx) / pi for all k >= 1.
+    lean: Barrier.diagonal_fourier
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.FourierSlice.
+  - source: >-
+      Theorem 2.3(1) (decay of hypercube projection ceilings): sincCeiling m -> 0 as m -> infinity.
+    lean: Barrier.sinc_ceiling_decay
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.FourierSlice (sharp leading constant
+      sqrt(6/pi) proved in Barrier.Laplace).
+  - source: >-
+      Theorem 2.3(1) (extra-coordinate invariance): adding extra cube coordinates preserves the
+      minimum projected chart volume 2^k.
+    lean: Barrier.extra_coordinates
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.AllDimensions.
+  - source: >-
+      Theorem 2.3(1) (all-dimension hypercube projection ceiling): for every k >= 1 and d = k+1+m,
+      the maximum linear-projection ratio of the diagonal k-plane in B_infty^d is attained and
+      equals sincCeiling (k + 1).
+    lean: Barrier.diagonal_projection_ceiling
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.AllDimensions.
+  - source: >-
+      Theorem 2.3(1) (exact sinc^4 value): sincCeiling 4 = 2/3.
+    lean: Barrier.sinc_four
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.AllDimensions.
+  - source: >-
+      Theorem 2.3(1) (sinc-to-spline ceiling identity): sincCeiling (k + 1) equals the (k+1)-th
+      central difference of positivePrimitive k at 0 divided by 2^k.
+    lean: Barrier.ceiling_spline
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.AllDimensions.
+  - source: >-
+      Theorem 3.1(1) (Walsh determinant polarization): twice the sum of det(M + A D_s) over even
+      sign diagonals D_s equals 2^k (det M + det A).
+    lean: Barrier.walsh_polarization
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.Walsh.
+  - source: >-
+      Theorem 3.1(1) (Walsh-simplex determinant identity): for M with vanishing column sums, the
+      sum of det(D_s + M) over even sign diagonals equals 2^(k - 1).
+    lean: Barrier.walsh_simplex
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Unconditional pure-Mathlib theorem; proved in Barrier.Walsh.
