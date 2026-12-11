@@ -71,6 +71,24 @@ Recorded honestly in `CLAIM_MAP.tsv`:
 
 ## 4. Verification
 
-Pending independent statement audit and cold verification receipts (`scripts/check.sh`,
-`PrintAxioms.lean`, `scripts/kernel_replay.sh` + standalone `nanoda 0.4.32`, and sandboxed
-`bwrap` `lake comparator`).
+Independently verified in a cold Lean 4.35.0 environment on commit `22ee6a5f` (with all `23`
+`.lean` files, `comparator.json`, `CLAIM_MAP.tsv`, `AUDIT.md`, `AUDIT_NOTES.md`, scripts, and
+manifests unchanged in this receipt commit):
+
+- **Cold `scripts/check.sh`:** `Build completed successfully (3822 jobs)`, `0` errors across all
+  `21` zero-sorry proof modules (`20` `Barrier` modules + `RegistrySolution.lean`), `40/40` public
+  theorems audited across `8` mapped rows (`4` unmapped) matching `AUDIT.md`.
+- **Axiom Audit (`PrintAxioms.lean` & full-library probe):** All `40/40` public theorems depend
+  strictly on `[propext, Classical.choice, Quot.sound]` (`0` custom axioms, `0` `native_decide`).
+- **Whole-Library Kernel Replay (`scripts/kernel_replay.sh`, `50,619` declaration records,
+  `111/111` safe names, `missing=0`, `SHA-256 0321d7b5...`):** `leanchecker` `.olean` replay
+  accepted `19/19` leaf `Barrier.*` modules (`1` declaration-free parent `Barrier`, `216 s`); all
+  `6/6` bundled export checkers accepted (`leanchecker --from-export`,
+  `leanchecker-paranoid --from-export`, `lean4lean --import` `50,616` decls, `nanoda` `52,647`
+  decls, `con-leche --verified` `50,619` decls, `con-ron --verified` `50,619` decls), strictly on
+  `propext, Quot.sound, Classical.choice`.
+- **Sandboxed `bwrap` `lake comparator` (`4/4` PASS, all `15` targets, `"definition_names": []`):**
+  (i) standard (`Your solution is okay!`, `3,798` jobs), (ii) external standalone `nanoda 0.4.32`
+  (7th kernel, `Your solution is okay!`), (iii) `--paranoid` (all `6/6` bundled kernels accepted on
+  `49,728`/`49,731` decls: `Your solution is okay!`), and (iv) negative-control mutation in
+  `Barrier.exact_two_thirds` (`2/3` -> `3/4`) rejected (`exit 1`).

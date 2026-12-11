@@ -171,8 +171,13 @@ review:
   reviewers:
   - Google Gemini
   notes: >-
-    Pending independent statement audit and cold verification receipts (cold build, PrintAxioms,
-    kernel replay, and sandboxed lake comparator).
+    Independent statement audit against frozen v1.26 and cold Lean 4.35.0 verification passed with
+    zero defects on commit 22ee6a5f (all 42 non-doc files byte-identical here): cold scripts/check.sh
+    (3822 jobs, 0 errors across 21 zero-sorry proof modules), 40/40 public theorems strictly on
+    [propext, Classical.choice, Quot.sound], whole-library scripts/kernel_replay.sh (19/19 leaf
+    modules + 6/6 export checkers on 50,619 records, SHA-256 0321d7b5), and 4/4 sandboxed bwrap
+    lake comparator runs across all 15 targets (standard, external nanoda 0.4.32, --paranoid all
+    6/6 kernels on 49,731 records, and mutated-statement negative control rejected exit 1).
 alignment:
   namespace: Barrier
   statements:
